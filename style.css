@@ -1,0 +1,445 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+header{
+    width: 100%;
+    height: 100vh;
+    background-image: url(digital.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+nav {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    text-decoration: none;
+    padding: 10px 25px ;
+    justify-content: space-between;
+    letter-spacing: 1.6px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+nav .logo{
+    color: black;
+    display: left;
+    font-size: 30px;
+    font-weight: bold;
+
+}
+nav .menu a{
+    text-decoration: none;
+    padding: 15px 15px;
+    padding-left: 10px;
+    letter-spacing: 2.6px;
+    color: white;
+    position: relative;
+}
+.menu a:before{
+    content:'' ;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    border-bottom: 2px solid black;
+    transition-duration: 0.6s;
+
+}
+.menu a:hover:before{
+    width:100%;
+}
+nav .register a{
+    text-decoration: none;
+    background-color: rgb(23, 23, 75);
+    color: white;
+    padding: 10px 2px;
+    letter-spacing: 1.6px;
+    font-size: 22px;
+    border-radius: 8px;
+    margin-left: 25px;
+    margin-right: 25px;
+    transition-duration: 0.6s;
+}
+.register a:hover{
+    background: transparent;
+    border: 1px solid rgb(35, 35, 66);
+    background-color: rgb(62, 111, 131);
+
+}
+.h-txt{
+    max-width: 650px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    color: white;
+    transition: 0.4ss;
+    
+}
+.h-txt a:hover{
+     background: transparent;
+    border: 1px solid blue;
+}
+.h-txt span{
+    letter-spacing: 5px;
+
+}
+.h-txt h1{
+    font-size: 3.5em;
+}
+.h-txt a{
+    text-decoration: none;
+    background-color: rgb(17, 17, 46);
+    color: white;
+    padding: 10px 20px;
+    letter-spacing: 3px;
+    border-radius: 8px;
+} 
+
+
+body {
+    background: linear-gradient(to right, #74ebd5, #acb6e5);
+    min-height: 100vh;
+    display:flex ;
+    align-items:center ;
+    justify-content:center ;
+}
+
+.about {
+    padding: 40px;
+}
+
+.about-container {
+    background: #ffffff;
+    max-width: 700px;
+    padding: 45px;
+    border-radius: 25px;
+    box-shadow: 0px 13px 13px rgb(17, 17, 46);
+    
+    text-align: center;
+}
+
+.about-container h1 {
+    font-size: 36px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    color: rgb(13, 6, 20);
+    font-size: 38px;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.about-container p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.about-container span {
+    color: #16a085;
+    font-weight: bold;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #16a085;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #138d75;
+}
+
+
+body {
+    background: linear-gradient(to right, #74ebd5, #acb6e5);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-container {
+    background: #fff;
+    padding: 40px;
+    width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.contact-container h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.contact-container p {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-box input,
+.input-box textarea {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    outline: none;
+    font-size: 16px;
+    resize: none;
+}
+
+.input-box label {
+    position: absolute;
+    left: 0;
+    top: 10px;
+    color: #888;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label,
+.input-box textarea:focus ~ label,
+.input-box textarea:valid ~ label {
+    top: -10px;
+    font-size: 14px;
+    color: #16a085;
+}
+
+.input-box input:focus,
+.input-box textarea:focus {
+    border-bottom-color: #16a085;
+}
+
+.textarea textarea {
+    height: 80px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #16a085;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #138d75;
+}
+
+body {
+    background: linear-gradient(to right, #74ebd5, #acb6e5);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.suggestion-container {
+    background: #ffffff;
+    padding: 40px;
+    width: 420px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.suggestion-container h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.suggestion-container p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-box input,
+.input-box textarea,
+.input-box select {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    outline: none;
+    font-size: 16px;
+    background: transparent;
+}
+
+.input-box select {
+    cursor: pointer;
+}
+
+.input-box label {
+    position: absolute;
+    left: 0;
+    top: 10px;
+    color: #888;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label,
+.input-box textarea:focus ~ label,
+.input-box textarea:valid ~ label,
+.input-box select:focus ~ label,
+.input-box select:valid ~ label {
+    top: -10px;
+    font-size: 14px;
+    color: #16a085;
+}
+
+.input-box input:focus,
+.input-box textarea:focus,
+.input-box select:focus {
+    border-bottom-color: #16a085;
+}
+
+.textarea textarea {
+    height: 90px;
+    resize: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #16a085;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #138d75;
+}
+
+
+body {
+    background: linear-gradient(to right, #74ebd5, #acb6e5);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.booking-container {
+    background: #ffffff;
+    padding: 40px;
+    width: 450px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.booking-container h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 8px;
+}
+
+.booking-container p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 22px;
+}
+
+.input-box input,
+.input-box textarea,
+.input-box select {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    outline: none;
+    font-size: 16px;
+    background: transparent;
+}
+
+.input-box select {
+    cursor: pointer;
+}
+
+.input-box label {
+    position: absolute;
+    left: 0;
+    top: 10px;
+    color: #888;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label,
+.input-box textarea:focus ~ label,
+.input-box textarea:valid ~ label,
+.input-box select:focus ~ label,
+.input-box select:valid ~ label {
+    top: -10px;
+    font-size: 14px;
+    color: #16a085;
+}
+
+.input-box input:focus,
+.input-box textarea:focus,
+.input-box select:focus {
+    border-bottom-color: #16a085;
+}
+
+.textarea textarea {
+    height: 80px;
+    resize: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #16a085;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #138d75;
+}
